@@ -1,0 +1,24 @@
+
+body{
+
+    overflow: hidden;
+}
+.container{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+button{
+
+    border: 1px solid black;
+    width: 200px;
+    height: 100px;
+    font-size: 30px;
+    border-radius: 14px;
+    background-color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: azure;
+}
